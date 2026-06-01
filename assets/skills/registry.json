@@ -1,0 +1,40 @@
+{
+  "version": "1.0.0",
+  "skills": [
+    {
+      "id": "session-start",
+      "name": "session-start",
+      "path": "session-start",
+      "description": "Start/resume work by reading project status, handoff, tasks, issues, and recommending one next target.",
+      "default": true
+    },
+    {
+      "id": "session-manager",
+      "name": "session-manager",
+      "path": "session-manager",
+      "description": "Update handoff/task/check status and close workflow safely.",
+      "default": true
+    },
+    {
+      "id": "qa-issue-intake",
+      "name": "qa-issue-intake",
+      "path": "qa-issue-intake",
+      "description": "Turn QA observations into cause-oriented issue/task drafts with human classification checks.",
+      "default": true
+    },
+    {
+      "id": "l-maker",
+      "name": "l-maker",
+      "path": "l-maker",
+      "description": "Interactive onboarding workflow for goal, phase, roadmap, and quality policy setup.",
+      "default": true
+    },
+    {
+      "id": "l-runner",
+      "name": "l-runner",
+      "path": "l-runner",
+      "description": "Conceptual template for quality-level workflow; project specific implementation is expected.",
+      "default": false
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "vaultcraft",
+  "version": "0.1.0",
+  "description": "CLI toolkit for initializing vault-based project workspaces with templates and selectable Codex skills.",
+  "type": "commonjs",
+  "license": "UNLICENSED",
+  "author": "vaultcraft contributors",
+  "homepage": "https://github.com/Ryokuman/vaultcraft",
+  "bugs": {
+    "url": "https://github.com/Ryokuman/vaultcraft/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ryokuman/vaultcraft.git"
+  },
+  "bin": {
+    "vaultcraft": "bin/vaultcraft",
+    "obs": "bin/obs"
+  },
+  "files": [
+    "bin/",
+    "assets/",
+    "src/"
+  ],
+  "scripts": {
+    "start": "node bin/vaultcraft",
+    "lint": "node -e \"console.log('lint scripts not configured')\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "obsidian",
+    "project-management",
+    "codex",
+    "vault",
+    "cli",
+    "template",
+    "ssot"
+  ]
+}
